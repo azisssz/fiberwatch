@@ -111,9 +111,9 @@ Ambang status ONT: **Normal** Rx ≥ -24 dBm, **Warning** -24 s.d. -27 dBm, **Kr
 
 Kelompok 12 — IF 703, Informatika PJJ S1
 
-| Nama | NIM | Kontribusi |
-|---|---|---|
-| _Sifana Candra A. Mukti_
-| _Yoggy Harmanda_
-| _Azis Ramadana Putra_
-| _Rabiah Al-Adawiyah_
+| Nama |
+|---|
+| _Sifana Candra A. Mukti_ |
+| _Yoggy Harmanda_ |
+| _Azis Ramadana Putra_ |
+| _Rabiah Al-Adawiyah_ |
