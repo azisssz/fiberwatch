@@ -20,14 +20,24 @@
         <section class="rounded-2xl border p-4 border-fw-garis">
             <h2 class="font-semibold">Buat tiket dari peringatan aktif</h2>
             <div class="mt-3 flex flex-wrap gap-3">
-                <select wire:model="peringatanId" class="w-full max-w-md rounded-xl border px-3 py-2 text-sm border-fw-garis bg-fw-panel2">
-                    <option value="">Pilih peringatan…</option>
-                    @foreach ($peringatanTanpaTiket as $peringatan)
-                        <option value="{{ $peringatan->id }}">
-                            {{ $peringatan->ont->kode }} ({{ $peringatan->ont->titikJaringan->nama }}) — {{ $peringatan->pesan }}
-                        </option>
-                    @endforeach
-                </select>
+                <div class="relative w-full max-w-md">
+                    <input type="search" wire:model.live.debounce.300ms="cariPeringatan"
+                        placeholder="Cari kode ONT atau DP, mis. ONT-MLW030402"
+                        class="w-full rounded-xl border px-3 py-2 text-sm border-fw-garis bg-fw-panel2">
+                    @if ($cariPeringatan !== '' && ! $peringatanId)
+                        <div class="absolute z-10 mt-1 max-h-64 w-full overflow-y-auto rounded-xl border border-fw-garis bg-fw-panel shadow-lg">
+                            @forelse ($peringatanTanpaTiket as $peringatan)
+                                <button type="button" wire:click="pilihPeringatan({{ $peringatan->id }}, '{{ $peringatan->ont->kode }}')"
+                                    class="block w-full cursor-pointer px-3 py-2 text-left text-sm hover:bg-fw-hover">
+                                    <span class="font-medium">{{ $peringatan->ont->kode }}</span>
+                                    <span class="text-fw-redup">({{ $peringatan->ont->titikJaringan->nama }}) — {{ $peringatan->pesan }}</span>
+                                </button>
+                            @empty
+                                <p class="px-3 py-2 text-sm text-fw-redup">Tidak ada peringatan cocok.</p>
+                            @endforelse
+                        </div>
+                    @endif
+                </div>
                 <select wire:model="teknisiId" class="rounded-xl border px-3 py-2 text-sm border-fw-garis bg-fw-panel2">
                     <option value="">Belum ditugaskan</option>
                     @foreach ($daftarTeknisi as $teknisi)

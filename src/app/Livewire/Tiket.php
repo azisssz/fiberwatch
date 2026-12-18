@@ -15,6 +15,8 @@ class Tiket extends Component
 {
     public ?int $peringatanId = null;
 
+    public string $cariPeringatan = '';
+
     public ?int $teknisiId = null;
 
     /** @var array<int, int|null> pilihan teknisi per tiket untuk penugasan */
@@ -23,6 +25,12 @@ class Tiket extends Component
     public ?string $pesan = null;
 
     public ?string $pesanGalat = null;
+
+    public function pilihPeringatan(int $id, string $kode): void
+    {
+        $this->peringatanId = $id;
+        $this->cariPeringatan = $kode;
+    }
 
     public function buatTiket(): void
     {
@@ -51,7 +59,7 @@ class Tiket extends Component
             'ditugaskan_pada' => $this->teknisiId ? now() : null,
         ]);
 
-        $this->reset(['peringatanId', 'teknisiId']);
+        $this->reset(['peringatanId', 'teknisiId', 'cariPeringatan']);
         $this->pesan = 'Tiket baru dibuat dari peringatan.';
     }
 
@@ -137,13 +145,13 @@ class Tiket extends Component
         $user = Auth::user();
 
         $daftarTiket = TiketModel::with(['ont.titikJaringan', 'teknisi'])
-            ->when($user?->isTeknisi(), fn($q) => $q->where('teknisi_id', $user->id))
+            ->when($user?->isTeknisi(), fn ($q) => $q->where('teknisi_id', $user->id))
             ->orderByDesc('created_at')
             ->get();
 
-        $selesai = $daftarTiket->where('status', 'selesai')->filter(fn($t) => $t->selesai_pada);
+        $selesai = $daftarTiket->where('status', 'selesai')->filter(fn ($t) => $t->selesai_pada);
         $mttrMenit = $selesai->isEmpty() ? null
-            : (int) round($selesai->avg(fn($t) => $t->created_at->diffInMinutes($t->selesai_pada)));
+            : (int) round($selesai->avg(fn ($t) => $t->created_at->diffInMinutes($t->selesai_pada)));
 
         return view('livewire.tiket', [
             'daftarTiket' => $daftarTiket,
@@ -151,8 +159,12 @@ class Tiket extends Component
             'jumlahSelesai' => $selesai->count(),
             'peringatanTanpaTiket' => Peringatan::with('ont.titikJaringan')
                 ->where('status', 'aktif')
-                ->whereDoesntHave('tiket', fn($q) => $q->whereNotIn('status', ['selesai', 'dibatalkan']))
+                ->whereDoesntHave('tiket', fn ($q) => $q->whereNotIn('status', ['selesai', 'dibatalkan']))
+                ->when($this->cariPeringatan !== '', fn ($q) => $q->whereHas('ont', fn ($o) => $o
+                    ->where('kode', 'like', '%' . $this->cariPeringatan . '%')
+                    ->orWhereHas('titikJaringan', fn ($t) => $t->where('nama', 'like', '%' . $this->cariPeringatan . '%'))))
                 ->orderByDesc('terdeteksi_pada')
+                ->limit(10)
                 ->get(),
             'daftarTeknisi' => User::where('role', UserRole::Teknisi)->orderBy('name')->get(),
         ]);
