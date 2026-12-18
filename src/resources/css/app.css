@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "../../vendor/livewire/flux/dist/flux.css";
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* Palet FiberWatch mode terang (konsep versi statis, dibalik) */
+    --color-fw-bg: #fdf2f5;
+    --color-fw-panel: #ffffff;
+    --color-fw-panel2: #fdf6f8;
+    --color-fw-teks: #200c17;
+    --color-fw-redup: #8f5b70;
+    --color-fw-aksen: #e11d48;
+    --color-fw-aksen-gelap: #ffffff;
+    --color-fw-garis: #f3d3de;
+    --color-fw-hover: #fce7ee;
+
+    /* Aksen Flux mengikuti sky FiberWatch */
+    --color-accent: #fb7185;
+    --color-accent-content: #fb7185;
+    --color-accent-foreground: #330a16;
+}
+
+.dark {
+    /* Palet FiberWatch mode gelap (konsep versi statis) */
+    --color-fw-bg: #1a0a12;
+    --color-fw-panel: #28101d;
+    --color-fw-panel2: #200c17;
+    --color-fw-teks: #fbe9f1;
+    --color-fw-redup: #c79bb0;
+    --color-fw-aksen: #fb7185;
+    --color-fw-aksen-gelap: #330a16;
+    --color-fw-garis: #462136;
+    --color-fw-hover: #38182a;
+
+    /* Zinc kit diarahkan ke navy di mode gelap agar Flux (sidebar, menu,
+       settings, login) ikut tema FiberWatch tanpa mengubah komponennya. */
+    --color-zinc-50: #fbe9f1;
+    --color-zinc-100: #f6d7e4;
+    --color-zinc-200: #eab8cb;
+    --color-zinc-300: #d69bb2;
+    --color-zinc-400: #c79bb0;
+    --color-zinc-500: #9c6a80;
+    --color-zinc-600: #63334a;
+    --color-zinc-700: #462136;
+    --color-zinc-800: #28101d;
+    --color-zinc-900: #200c17;
+    --color-zinc-950: #1a0a12;
+
+    --color-accent: #fb7185;
+    --color-accent-content: #fb7185;
+    --color-accent-foreground: #330a16;
+}
+
+/* Peta Leaflet gelap seperti versi statis */
+.leaflet-container {
+    background: #200c17;
+    font-family: inherit;
+}
+.dark .leaflet-tile-pane img {
+    filter: grayscale(100%) invert(92%) brightness(0.95) contrast(0.95) !important;
+}

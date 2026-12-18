@@ -1,0 +1,4733 @@
+{
+ "sumber": "doc-fiberwatch.kml (Google Earth) — jaringan FTTH area Melawai/Wijaya, Jakarta Selatan",
+ "titik": [
+  {
+   "id": "T001",
+   "nama": "RK MELAWAI",
+   "jenis": "RK",
+   "lat": -6.2453386,
+   "lng": 106.8041364,
+   "folder": "RK MELAWAI",
+   "keterangan": "RK KABEL 84 T5 C7&8"
+  },
+  {
+   "id": "T002",
+   "nama": "SUPERPOP JAKARTA WIJAYA",
+   "jenis": "POP",
+   "lat": -6.2531118,
+   "lng": 106.8005251,
+   "folder": "RK MELAWAI",
+   "keterangan": ""
+  },
+  {
+   "id": "T003",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2474284,
+   "lng": 106.8058573,
+   "folder": "RK MELAWAI > KABEL 1 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T004",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2454429,
+   "lng": 106.8043375,
+   "folder": "RK MELAWAI > KABEL 1 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T005",
+   "nama": "MLW 010601",
+   "jenis": "DP",
+   "lat": -6.2454104,
+   "lng": 106.8043976,
+   "folder": "RK MELAWAI > KABEL 1 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T006",
+   "nama": "MLW 030101",
+   "jenis": "DP",
+   "lat": -6.2416978,
+   "lng": 106.8049502,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T007",
+   "nama": "MLW 030102",
+   "jenis": "DP",
+   "lat": -6.2410063,
+   "lng": 106.8049683,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T008",
+   "nama": "MLW 030103",
+   "jenis": "DP",
+   "lat": -6.2406178,
+   "lng": 106.8050016,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T009",
+   "nama": "MLW 030104",
+   "jenis": "DP",
+   "lat": -6.2402091,
+   "lng": 106.8065233,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T010",
+   "nama": "MLW 030202",
+   "jenis": "DP",
+   "lat": -6.2407073,
+   "lng": 106.8065699,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": "RK 030302"
+  },
+  {
+   "id": "T011",
+   "nama": "MLW 030203",
+   "jenis": "DP",
+   "lat": -6.2409219,
+   "lng": 106.8060051,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": "RK 030303"
+  },
+  {
+   "id": "T012",
+   "nama": "MLW 030204",
+   "jenis": "DP",
+   "lat": -6.241874,
+   "lng": 106.8056835,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": "RK 030304"
+  },
+  {
+   "id": "T013",
+   "nama": "MLW 030304",
+   "jenis": "DP",
+   "lat": -6.2447723,
+   "lng": 106.8048493,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": "RK 030201"
+  },
+  {
+   "id": "T014",
+   "nama": "MLW 030304",
+   "jenis": "DP",
+   "lat": -6.2442558,
+   "lng": 106.8046489,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T015",
+   "nama": "MLW 030401",
+   "jenis": "DP",
+   "lat": -6.243667,
+   "lng": 106.8042453,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T016",
+   "nama": "MLW 030402",
+   "jenis": "DP",
+   "lat": -6.2429166,
+   "lng": 106.8015606,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T017",
+   "nama": "MLW 030404",
+   "jenis": "DP",
+   "lat": -6.2435878,
+   "lng": 106.8037417,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T018",
+   "nama": "MLW 030404 & 030706",
+   "jenis": "DP",
+   "lat": -6.2411111,
+   "lng": 106.8015723,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T019",
+   "nama": "MLW 030501",
+   "jenis": "DP",
+   "lat": -6.2427564,
+   "lng": 106.803525,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T020",
+   "nama": "MLW 030502",
+   "jenis": "DP",
+   "lat": -6.2411432,
+   "lng": 106.8042452,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T021",
+   "nama": "MLW 030503",
+   "jenis": "DP",
+   "lat": -6.2426306,
+   "lng": 106.8021931,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T022",
+   "nama": "MLW 030504",
+   "jenis": "DP",
+   "lat": -6.2415371,
+   "lng": 106.8008535,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T023",
+   "nama": "MLW 030602",
+   "jenis": "DP",
+   "lat": -6.242782,
+   "lng": 106.8058472,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T024",
+   "nama": "MLW 030603",
+   "jenis": "DP",
+   "lat": -6.2455092,
+   "lng": 106.8050103,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T025",
+   "nama": "MLW 030701",
+   "jenis": "DP",
+   "lat": -6.2418814,
+   "lng": 106.8031708,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T026",
+   "nama": "MLW 030703",
+   "jenis": "DP",
+   "lat": -6.2430195,
+   "lng": 106.8062457,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T027",
+   "nama": "MLW 030704",
+   "jenis": "DP",
+   "lat": -6.2422252,
+   "lng": 106.806128,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T028",
+   "nama": "MLW 030504 (A)",
+   "jenis": "DP",
+   "lat": -6.2420361,
+   "lng": 106.8008806,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": "6°14'31.33\"S106°48'3.17\"E"
+  },
+  {
+   "id": "T029",
+   "nama": "MLW 030709",
+   "jenis": "DP",
+   "lat": -6.2422686,
+   "lng": 106.8028232,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T030",
+   "nama": "MLW 030710",
+   "jenis": "DP",
+   "lat": -6.2432281,
+   "lng": 106.8039947,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T031",
+   "nama": "MLW 030711",
+   "jenis": "DP",
+   "lat": -6.2425017,
+   "lng": 106.8051387,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T032",
+   "nama": "MLW 030712",
+   "jenis": "DP",
+   "lat": -6.2423153,
+   "lng": 106.8047964,
+   "folder": "RK MELAWAI > KABEL 3 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T033",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.241159,
+   "lng": 106.8032012,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T034",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2436833,
+   "lng": 106.80425,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": "6°14'37.26\"S 106°48'15.30\"E"
+  },
+  {
+   "id": "T035",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2411411,
+   "lng": 106.8021822,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T036",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2423288,
+   "lng": 106.8026282,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T037",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2447575,
+   "lng": 106.8048486,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": "ARAH RK KABEL 84 T5 C7-12 ========> ARAH ISKANDARSYAH 1 KABEL 48 T5 C7-12"
+  },
+  {
+   "id": "T038",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2422614,
+   "lng": 106.8061151,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T039",
+   "nama": "Untitled Placemark",
+   "jenis": "Lainnya",
+   "lat": -6.2419958,
+   "lng": 106.8032006,
+   "folder": "RK MELAWAI > KABEL 3 > CLOSURE",
+   "keterangan": "ARAH RK KABEL 48 T5 C7-12 =======> AKSES MBLOCK"
+  },
+  {
+   "id": "T040",
+   "nama": "MLW 020101",
+   "jenis": "DP",
+   "lat": -6.2462869,
+   "lng": 106.8013491,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T041",
+   "nama": "MLW 020103",
+   "jenis": "DP",
+   "lat": -6.2457876,
+   "lng": 106.8013379,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T042",
+   "nama": "MLW 020104",
+   "jenis": "DP",
+   "lat": -6.2457885,
+   "lng": 106.8000189,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T043",
+   "nama": "MLW 020201",
+   "jenis": "DP",
+   "lat": -6.2452624,
+   "lng": 106.8000001,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T044",
+   "nama": "MLW 020202",
+   "jenis": "DP",
+   "lat": -6.2443223,
+   "lng": 106.7998914,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T045",
+   "nama": "MLW 020203",
+   "jenis": "DP",
+   "lat": -6.2443523,
+   "lng": 106.7988261,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T046",
+   "nama": "MLW 020204",
+   "jenis": "DP",
+   "lat": -6.2450046,
+   "lng": 106.798831,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T047",
+   "nama": "MLW 020301",
+   "jenis": "DP",
+   "lat": -6.2460111,
+   "lng": 106.7985197,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T048",
+   "nama": "MLW 020302",
+   "jenis": "DP",
+   "lat": -6.249602,
+   "lng": 106.7976065,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T049",
+   "nama": "MLW 020303",
+   "jenis": "DP",
+   "lat": -6.2500985,
+   "lng": 106.797565,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T050",
+   "nama": "MLW 020401",
+   "jenis": "DP",
+   "lat": -6.2465413,
+   "lng": 106.7999429,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T051",
+   "nama": "MLW 020402",
+   "jenis": "DP",
+   "lat": -6.2465921,
+   "lng": 106.7986011,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T052",
+   "nama": "MLW 020403",
+   "jenis": "DP",
+   "lat": -6.2470204,
+   "lng": 106.7985425,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T053",
+   "nama": "MLW 020404",
+   "jenis": "DP",
+   "lat": -6.2470006,
+   "lng": 106.7998032,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T054",
+   "nama": "MLW 020501",
+   "jenis": "DP",
+   "lat": -6.2477276,
+   "lng": 106.7999468,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T055",
+   "nama": "MLW 020502",
+   "jenis": "DP",
+   "lat": -6.2476805,
+   "lng": 106.7984293,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T056",
+   "nama": "MLW 020503",
+   "jenis": "DP",
+   "lat": -6.2481263,
+   "lng": 106.7983486,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T057",
+   "nama": "MLW 020504",
+   "jenis": "DP",
+   "lat": -6.2481178,
+   "lng": 106.7998245,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T058",
+   "nama": "MLW 020601",
+   "jenis": "DP",
+   "lat": -6.2487172,
+   "lng": 106.7999707,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T059",
+   "nama": "MLW 020602",
+   "jenis": "DP",
+   "lat": -6.2487524,
+   "lng": 106.7983142,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T060",
+   "nama": "MLW 020603",
+   "jenis": "DP",
+   "lat": -6.2490609,
+   "lng": 106.7981804,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T061",
+   "nama": "MLW 020604",
+   "jenis": "DP",
+   "lat": -6.2492322,
+   "lng": 106.799865,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T062",
+   "nama": "MLW 020701",
+   "jenis": "DP",
+   "lat": -6.2498085,
+   "lng": 106.7999871,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T063",
+   "nama": "MLW 020702",
+   "jenis": "DP",
+   "lat": -6.2497904,
+   "lng": 106.7981262,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T064",
+   "nama": "MLW 020703",
+   "jenis": "DP",
+   "lat": -6.2502387,
+   "lng": 106.7981055,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T065",
+   "nama": "MLW 020704",
+   "jenis": "DP",
+   "lat": -6.2503652,
+   "lng": 106.7998881,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T066",
+   "nama": "MLW 020801",
+   "jenis": "DP",
+   "lat": -6.25085,
+   "lng": 106.8000034,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T067",
+   "nama": "MLW 020802",
+   "jenis": "DP",
+   "lat": -6.250852,
+   "lng": 106.798074,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T068",
+   "nama": "MLW 020803",
+   "jenis": "DP",
+   "lat": -6.2512584,
+   "lng": 106.7980403,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T069",
+   "nama": "MLW 020804",
+   "jenis": "DP",
+   "lat": -6.2512816,
+   "lng": 106.7998689,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T070",
+   "nama": "MLW 020902",
+   "jenis": "DP",
+   "lat": -6.2476977,
+   "lng": 106.801349,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T071",
+   "nama": "MLW 020904",
+   "jenis": "DP",
+   "lat": -6.2483783,
+   "lng": 106.8019954,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T072",
+   "nama": "MLW 021002",
+   "jenis": "DP",
+   "lat": -6.2440597,
+   "lng": 106.8014689,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T073",
+   "nama": "MLW 021003",
+   "jenis": "DP",
+   "lat": -6.2446267,
+   "lng": 106.8024363,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T074",
+   "nama": "MLW 021101",
+   "jenis": "DP",
+   "lat": -6.2473155,
+   "lng": 106.8020708,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T075",
+   "nama": "MLW 021103",
+   "jenis": "DP",
+   "lat": -6.2468591,
+   "lng": 106.8035183,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T076",
+   "nama": "MLW 021104",
+   "jenis": "DP",
+   "lat": -6.247701,
+   "lng": 106.80251,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T077",
+   "nama": "MLW 021201",
+   "jenis": "DP",
+   "lat": -6.246458,
+   "lng": 106.8032228,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T078",
+   "nama": "MLW 021204",
+   "jenis": "DP",
+   "lat": -6.248339,
+   "lng": 106.8027969,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T079",
+   "nama": "MLW 021205",
+   "jenis": "DP",
+   "lat": -6.2483658,
+   "lng": 106.8013602,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T080",
+   "nama": "MLW 021206",
+   "jenis": "DP",
+   "lat": -6.249576,
+   "lng": 106.8013399,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T081",
+   "nama": "MLW 021209",
+   "jenis": "DP",
+   "lat": -6.2486209,
+   "lng": 106.803284,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T082",
+   "nama": "MLW 021210",
+   "jenis": "DP",
+   "lat": -6.2470307,
+   "lng": 106.8046259,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T083",
+   "nama": "MLW 021211",
+   "jenis": "DP",
+   "lat": -6.2473802,
+   "lng": 106.8049097,
+   "folder": "RK MELAWAI > KABEL 2 > DP",
+   "keterangan": ""
+  },
+  {
+   "id": "T084",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2457786,
+   "lng": 106.8000784,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T085",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2458432,
+   "lng": 106.8013444,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T086",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2464475,
+   "lng": 106.7999175,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T087",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2486845,
+   "lng": 106.7999698,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T088",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2497765,
+   "lng": 106.8000053,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T089",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.250803,
+   "lng": 106.800015,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T090",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2473113,
+   "lng": 106.8020719,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T091",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.2483522,
+   "lng": 106.8013561,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T092",
+   "nama": "CLOSURE",
+   "jenis": "Closure",
+   "lat": -6.248308,
+   "lng": 106.8027923,
+   "folder": "RK MELAWAI > KABEL 2 > CLOSURE",
+   "keterangan": ""
+  },
+  {
+   "id": "T093",
+   "nama": "MLW 030708",
+   "jenis": "DP",
+   "lat": -6.2420509,
+   "lng": 106.7986275,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE",
+   "keterangan": ""
+  },
+  {
+   "id": "T094",
+   "nama": "Untitled Placemark",
+   "jenis": "Lainnya",
+   "lat": -6.2415486,
+   "lng": 106.800933,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE",
+   "keterangan": ""
+  },
+  {
+   "id": "T095",
+   "nama": "Untitled Placemark",
+   "jenis": "Lainnya",
+   "lat": -6.2422078,
+   "lng": 106.8003532,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE",
+   "keterangan": ""
+  },
+  {
+   "id": "T096",
+   "nama": "Untitled Placemark",
+   "jenis": "Pole",
+   "lat": -6.2422012,
+   "lng": 106.7999563,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE > POLE",
+   "keterangan": ""
+  },
+  {
+   "id": "T097",
+   "nama": "Untitled Placemark",
+   "jenis": "Pole",
+   "lat": -6.2421971,
+   "lng": 106.799482,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE > POLE",
+   "keterangan": ""
+  },
+  {
+   "id": "T098",
+   "nama": "Untitled Placemark",
+   "jenis": "Pole",
+   "lat": -6.2421782,
+   "lng": 106.7990411,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE > POLE",
+   "keterangan": ""
+  },
+  {
+   "id": "T099",
+   "nama": "Untitled Placemark",
+   "jenis": "Pole",
+   "lat": -6.2420509,
+   "lng": 106.7986374,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE > POLE",
+   "keterangan": ""
+  }
+ ],
+ "jalur": [
+  {
+   "id": "J01",
+   "nama": "Untitled Path",
+   "core": null,
+   "folder": "RK MELAWAI > JALUR BACKBONE",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.253099,
+     106.8005281
+    ],
+    [
+     -6.2530735,
+     106.8006164
+    ],
+    [
+     -6.252627,
+     106.8005052
+    ]
+   ]
+  },
+  {
+   "id": "J02",
+   "nama": "Untitled Path",
+   "core": null,
+   "folder": "RK MELAWAI > JALUR BACKBONE",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2526354,
+     106.8005014
+    ],
+    [
+     -6.2525827,
+     106.8007122
+    ],
+    [
+     -6.2523646,
+     106.8006585
+    ],
+    [
+     -6.2524657,
+     106.8002697
+    ],
+    [
+     -6.2525557,
+     106.799874
+    ],
+    [
+     -6.2527511,
+     106.7990945
+    ],
+    [
+     -6.2529129,
+     106.7982233
+    ],
+    [
+     -6.2529298,
+     106.7980596
+    ],
+    [
+     -6.2528442,
+     106.798036
+    ]
+   ]
+  },
+  {
+   "id": "J03",
+   "nama": "Untitled Path",
+   "core": null,
+   "folder": "RK MELAWAI > JALUR BACKBONE",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2528405,
+     106.7980395
+    ],
+    [
+     -6.2524351,
+     106.797938
+    ],
+    [
+     -6.2520713,
+     106.7979625
+    ],
+    [
+     -6.2516661,
+     106.797956
+    ],
+    [
+     -6.2513943,
+     106.7979794
+    ],
+    [
+     -6.2510995,
+     106.7979719
+    ],
+    [
+     -6.2505522,
+     106.7980257
+    ],
+    [
+     -6.2501923,
+     106.7981847
+    ],
+    [
+     -6.2497946,
+     106.7981918
+    ],
+    [
+     -6.2494646,
+     106.7982242
+    ],
+    [
+     -6.2491541,
+     106.7982661
+    ],
+    [
+     -6.2488567,
+     106.7983045
+    ],
+    [
+     -6.2485289,
+     106.7983325
+    ],
+    [
+     -6.2482703,
+     106.7983862
+    ],
+    [
+     -6.2479599,
+     106.7984158
+    ],
+    [
+     -6.24774,
+     106.7982875
+    ],
+    [
+     -6.2473788,
+     106.7983638
+    ],
+    [
+     -6.247029,
+     106.7984268
+    ],
+    [
+     -6.2468226,
+     106.7984578
+    ],
+    [
+     -6.2465435,
+     106.7984684
+    ]
+   ]
+  },
+  {
+   "id": "J04",
+   "nama": "48",
+   "core": 48,
+   "folder": "RK MELAWAI > FEDEER MELAWAI",
+   "keterangan": "jumlah core: 48 klasifikasi kabel: akses letak kabel:udara",
+   "koordinat": [
+    [
+     -6.2453353,
+     106.8041456
+    ],
+    [
+     -6.2454905,
+     106.804245
+    ],
+    [
+     -6.2457183,
+     106.8038571
+    ],
+    [
+     -6.2463725,
+     106.8043243
+    ],
+    [
+     -6.2468519,
+     106.8035738
+    ],
+    [
+     -6.2463761,
+     106.8032243
+    ],
+    [
+     -6.2466829,
+     106.8028154
+    ],
+    [
+     -6.2472359,
+     106.8020608
+    ],
+    [
+     -6.2476934,
+     106.8015203
+    ],
+    [
+     -6.2477146,
+     106.8014017
+    ],
+    [
+     -6.2476341,
+     106.8014015
+    ],
+    [
+     -6.247667,
+     106.7999803
+    ],
+    [
+     -6.2468405,
+     106.7999806
+    ],
+    [
+     -6.2468534,
+     106.8000151
+    ]
+   ]
+  },
+  {
+   "id": "J05",
+   "nama": "84",
+   "core": 84,
+   "folder": "RK MELAWAI > KABEL 1 > KABEL",
+   "keterangan": "312",
+   "koordinat": [
+    [
+     -6.2474072,
+     106.8058764
+    ],
+    [
+     -6.2464378,
+     106.8051242
+    ],
+    [
+     -6.2453947,
+     106.8043908
+    ]
+   ]
+  },
+  {
+   "id": "J06",
+   "nama": "96",
+   "core": 96,
+   "folder": "RK MELAWAI > KABEL 1 > KABEL",
+   "keterangan": "35.6",
+   "koordinat": [
+    [
+     -6.2453339,
+     106.804154
+    ],
+    [
+     -6.2454425,
+     106.8042456
+    ],
+    [
+     -6.2453867,
+     106.8044163
+    ]
+   ]
+  },
+  {
+   "id": "J07",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "380",
+   "koordinat": [
+    [
+     -6.241472,
+     106.8008606
+    ],
+    [
+     -6.2410644,
+     106.8008416
+    ],
+    [
+     -6.2411031,
+     106.8021746
+    ],
+    [
+     -6.2411304,
+     106.8031998
+    ],
+    [
+     -6.2418869,
+     106.8031729
+    ]
+   ]
+  },
+  {
+   "id": "J08",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "211",
+   "koordinat": [
+    [
+     -6.2435748,
+     106.8037375
+    ],
+    [
+     -6.2431896,
+     106.803987
+    ],
+    [
+     -6.2435993,
+     106.8042593
+    ],
+    [
+     -6.2436802,
+     106.8042504
+    ],
+    [
+     -6.24362,
+     106.8042721
+    ],
+    [
+     -6.2432237,
+     106.804691
+    ],
+    [
+     -6.2428655,
+     106.8049736
+    ],
+    [
+     -6.242594,
+     106.8051134
+    ],
+    [
+     -6.2424994,
+     106.8051503
+    ],
+    [
+     -6.2423036,
+     106.8047844
+    ]
+   ]
+  },
+  {
+   "id": "J09",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "393",
+   "koordinat": [
+    [
+     -6.2425894,
+     106.8021954
+    ],
+    [
+     -6.2410904,
+     106.8022026
+    ],
+    [
+     -6.2411408,
+     106.8042518
+    ]
+   ]
+  },
+  {
+   "id": "J10",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "250",
+   "koordinat": [
+    [
+     -6.2447636,
+     106.8048617
+    ],
+    [
+     -6.2448903,
+     106.8049684
+    ],
+    [
+     -6.245262,
+     106.8045191
+    ],
+    [
+     -6.2456691,
+     106.8048199
+    ],
+    [
+     -6.2454954,
+     106.8050423
+    ]
+   ]
+  },
+  {
+   "id": "J11",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "325",
+   "koordinat": [
+    [
+     -6.240924,
+     106.8059916
+    ],
+    [
+     -6.240704,
+     106.806571
+    ],
+    [
+     -6.2408941,
+     106.8065955
+    ],
+    [
+     -6.2411997,
+     106.8066108
+    ],
+    [
+     -6.2421215,
+     106.8060689
+    ],
+    [
+     -6.2421977,
+     106.8061259
+    ],
+    [
+     -6.2421595,
+     106.8060229
+    ],
+    [
+     -6.2420673,
+     106.8060693
+    ],
+    [
+     -6.2418532,
+     106.8056819
+    ]
+   ]
+  },
+  {
+   "id": "J12",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "201",
+   "koordinat": [
+    [
+     -6.2411092,
+     106.801585
+    ],
+    [
+     -6.2429272,
+     106.8015607
+    ]
+   ]
+  },
+  {
+   "id": "J13",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2411527,
+     106.8031989
+    ],
+    [
+     -6.2411679,
+     106.8031379
+    ],
+    [
+     -6.2411507,
+     106.8025691
+    ],
+    [
+     -6.2419401,
+     106.8025686
+    ],
+    [
+     -6.2423955,
+     106.802557
+    ],
+    [
+     -6.2424038,
+     106.802726
+    ],
+    [
+     -6.2422625,
+     106.8027267
+    ],
+    [
+     -6.2422741,
+     106.8028425
+    ]
+   ]
+  },
+  {
+   "id": "J14",
+   "nama": "48",
+   "core": 48,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "411",
+   "koordinat": [
+    [
+     -6.2447645,
+     106.8048346
+    ],
+    [
+     -6.2446452,
+     106.8049374
+    ],
+    [
+     -6.2442144,
+     106.8046151
+    ],
+    [
+     -6.2437687,
+     106.8043092
+    ],
+    [
+     -6.2433388,
+     106.8039805
+    ],
+    [
+     -6.2427963,
+     106.8035407
+    ],
+    [
+     -6.2426276,
+     106.8034676
+    ],
+    [
+     -6.2427129,
+     106.8033612
+    ],
+    [
+     -6.242438,
+     106.8031813
+    ],
+    [
+     -6.2418597,
+     106.8031674
+    ],
+    [
+     -6.2418647,
+     106.8031557
+    ]
+   ]
+  },
+  {
+   "id": "J15",
+   "nama": "84",
+   "core": 84,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "89",
+   "koordinat": [
+    [
+     -6.2453279,
+     106.8041418
+    ],
+    [
+     -6.2453793,
+     106.8042933
+    ],
+    [
+     -6.2452494,
+     106.8045076
+    ],
+    [
+     -6.2448732,
+     106.8048874
+    ],
+    [
+     -6.2447692,
+     106.8048346
+    ]
+   ]
+  },
+  {
+   "id": "J16",
+   "nama": "84",
+   "core": 84,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "819",
+   "koordinat": [
+    [
+     -6.2447836,
+     106.8048389
+    ],
+    [
+     -6.2445172,
+     106.8050881
+    ],
+    [
+     -6.2441368,
+     106.8054453
+    ],
+    [
+     -6.2437146,
+     106.8058175
+    ],
+    [
+     -6.2430881,
+     106.8062463
+    ],
+    [
+     -6.242967,
+     106.8062449
+    ],
+    [
+     -6.2427769,
+     106.8058475
+    ],
+    [
+     -6.2426155,
+     106.805928
+    ],
+    [
+     -6.2422307,
+     106.8061454
+    ]
+   ]
+  },
+  {
+   "id": "J17",
+   "nama": "KABEL 2 CORE",
+   "core": 2,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2415151,
+     106.8008638
+    ],
+    [
+     -6.2419876,
+     106.8008814
+    ]
+   ]
+  },
+  {
+   "id": "J18",
+   "nama": "48",
+   "core": 48,
+   "folder": "RK MELAWAI > KABEL 3 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2422519,
+     106.8060988
+    ],
+    [
+     -6.2422026,
+     106.8060141
+    ],
+    [
+     -6.2421411,
+     106.8059176
+    ],
+    [
+     -6.2416853,
+     106.8049473
+    ],
+    [
+     -6.2410019,
+     106.8049806
+    ],
+    [
+     -6.2406046,
+     106.805004
+    ],
+    [
+     -6.2405845,
+     106.805414
+    ],
+    [
+     -6.2403919,
+     106.806001
+    ],
+    [
+     -6.2401891,
+     106.8065153
+    ]
+   ]
+  },
+  {
+   "id": "J19",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "583",
+   "koordinat": [
+    [
+     -6.2472803,
+     106.8020429
+    ],
+    [
+     -6.2481148,
+     106.8026503
+    ],
+    [
+     -6.2483458,
+     106.8028201
+    ],
+    [
+     -6.2469944,
+     106.8046119
+    ],
+    [
+     -6.2473667,
+     106.8049209
+    ]
+   ]
+  },
+  {
+   "id": "J20",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "286",
+   "koordinat": [
+    [
+     -6.2481231,
+     106.7983581
+    ],
+    [
+     -6.2476588,
+     106.7984252
+    ],
+    [
+     -6.2476615,
+     106.7999635
+    ],
+    [
+     -6.2477124,
+     106.7999466
+    ],
+    [
+     -6.2477003,
+     106.7998221
+    ],
+    [
+     -6.2481077,
+     106.7998286
+    ]
+   ]
+  },
+  {
+   "id": "J21",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "317",
+   "koordinat": [
+    [
+     -6.2512248,
+     106.7998732
+    ],
+    [
+     -6.2507907,
+     106.8000092
+    ],
+    [
+     -6.2507445,
+     106.798044
+    ],
+    [
+     -6.2512507,
+     106.7980178
+    ]
+   ]
+  },
+  {
+   "id": "J22",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "296",
+   "koordinat": [
+    [
+     -6.2491886,
+     106.7998918
+    ],
+    [
+     -6.2487139,
+     106.7999762
+    ],
+    [
+     -6.2487525,
+     106.7982208
+    ],
+    [
+     -6.2490545,
+     106.7981742
+    ]
+   ]
+  },
+  {
+   "id": "J23",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "81",
+   "koordinat": [
+    [
+     -6.2483498,
+     106.8028061
+    ],
+    [
+     -6.2482123,
+     106.8029778
+    ],
+    [
+     -6.2486299,
+     106.8032751
+    ]
+   ]
+  },
+  {
+   "id": "J24",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "295",
+   "koordinat": [
+    [
+     -6.2468328,
+     106.803521
+    ],
+    [
+     -6.2464254,
+     106.8032102
+    ],
+    [
+     -6.2472898,
+     106.8020542
+    ],
+    [
+     -6.2473164,
+     106.8020768
+    ],
+    [
+     -6.2472547,
+     106.8021961
+    ],
+    [
+     -6.2476963,
+     106.8025081
+    ]
+   ]
+  },
+  {
+   "id": "J25",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "328",
+   "koordinat": [
+    [
+     -6.2503208,
+     106.7998802
+    ],
+    [
+     -6.2497432,
+     106.79996
+    ],
+    [
+     -6.2497072,
+     106.7981089
+    ],
+    [
+     -6.2502404,
+     106.798106
+    ]
+   ]
+  },
+  {
+   "id": "J26",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "71",
+   "koordinat": [
+    [
+     -6.2483714,
+     106.8013494
+    ],
+    [
+     -6.2483798,
+     106.8019836
+    ]
+   ]
+  },
+  {
+   "id": "J27",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "814",
+   "koordinat": [
+    [
+     -6.2462596,
+     106.8013477
+    ],
+    [
+     -6.2469039,
+     106.8013466
+    ],
+    [
+     -6.2480175,
+     106.8013611
+    ],
+    [
+     -6.2492894,
+     106.8013421
+    ],
+    [
+     -6.2495724,
+     106.8013327
+    ]
+   ]
+  },
+  {
+   "id": "J28",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "206",
+   "koordinat": [
+    [
+     -6.2457922,
+     106.801332
+    ],
+    [
+     -6.2453568,
+     106.8013149
+    ],
+    [
+     -6.2451221,
+     106.8015141
+    ],
+    [
+     -6.2439873,
+     106.8014685
+    ],
+    [
+     -6.2438405,
+     106.8014736
+    ],
+    [
+     -6.2438256,
+     106.8020137
+    ],
+    [
+     -6.2441692,
+     106.8020523
+    ],
+    [
+     -6.2441817,
+     106.8022138
+    ],
+    [
+     -6.2441961,
+     106.8024644
+    ],
+    [
+     -6.2446119,
+     106.8024516
+    ]
+   ]
+  },
+  {
+   "id": "J29",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "351",
+   "koordinat": [
+    [
+     -6.2449611,
+     106.7988304
+    ],
+    [
+     -6.2443288,
+     106.7988224
+    ],
+    [
+     -6.2443032,
+     106.7999006
+    ],
+    [
+     -6.2452395,
+     106.8000088
+    ],
+    [
+     -6.2457578,
+     106.8000275
+    ]
+   ]
+  },
+  {
+   "id": "J30",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "128",
+   "koordinat": [
+    [
+     -6.2465453,
+     106.7999303
+    ],
+    [
+     -6.2468974,
+     106.7999284
+    ],
+    [
+     -6.2474105,
+     106.7999344
+    ],
+    [
+     -6.2477011,
+     106.7999502
+    ]
+   ]
+  },
+  {
+   "id": "J31",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "266",
+   "koordinat": [
+    [
+     -6.2470333,
+     106.7985554
+    ],
+    [
+     -6.2465921,
+     106.7985934
+    ],
+    [
+     -6.2465502,
+     106.7999255
+    ],
+    [
+     -6.2465739,
+     106.7999491
+    ],
+    [
+     -6.2465836,
+     106.7998371
+    ],
+    [
+     -6.2469783,
+     106.7998126
+    ]
+   ]
+  },
+  {
+   "id": "J32",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "982",
+   "koordinat": [
+    [
+     -6.2465422,
+     106.799938
+    ],
+    [
+     -6.2465087,
+     106.7998611
+    ],
+    [
+     -6.2465565,
+     106.7985995
+    ],
+    [
+     -6.2465581,
+     106.7984969
+    ],
+    [
+     -6.2460227,
+     106.7985222
+    ]
+   ]
+  },
+  {
+   "id": "J33",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2470214,
+     106.7985451
+    ],
+    [
+     -6.2470166,
+     106.798449
+    ],
+    [
+     -6.2496674,
+     106.7980568
+    ],
+    [
+     -6.2496021,
+     106.7975968
+    ],
+    [
+     -6.2501159,
+     106.797565
+    ]
+   ]
+  },
+  {
+   "id": "J34",
+   "nama": "144",
+   "core": 144,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "321",
+   "koordinat": [
+    [
+     -6.2453475,
+     106.8041386
+    ],
+    [
+     -6.2453609,
+     106.8041474
+    ],
+    [
+     -6.2454477,
+     106.8039608
+    ],
+    [
+     -6.2455316,
+     106.8037879
+    ],
+    [
+     -6.2456466,
+     106.8034874
+    ],
+    [
+     -6.2456945,
+     106.8032437
+    ],
+    [
+     -6.2457125,
+     106.8029567
+    ],
+    [
+     -6.2457281,
+     106.802756
+    ],
+    [
+     -6.2457477,
+     106.8023283
+    ],
+    [
+     -6.2457747,
+     106.8019186
+    ],
+    [
+     -6.2457572,
+     106.8013339
+    ]
+   ]
+  },
+  {
+   "id": "J35",
+   "nama": "48",
+   "core": 48,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "476",
+   "koordinat": [
+    [
+     -6.2465161,
+     106.7999503
+    ],
+    [
+     -6.2468158,
+     106.8000078
+    ],
+    [
+     -6.2487059,
+     106.7999973
+    ],
+    [
+     -6.2497325,
+     106.8000151
+    ],
+    [
+     -6.2508117,
+     106.8000205
+    ]
+   ]
+  },
+  {
+   "id": "J36",
+   "nama": "84",
+   "core": 84,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2457743,
+     106.8013707
+    ],
+    [
+     -6.2457741,
+     106.8013963
+    ],
+    [
+     -6.2457808,
+     106.8014022
+    ],
+    [
+     -6.2457742,
+     106.8000109
+    ]
+   ]
+  },
+  {
+   "id": "J37",
+   "nama": "96",
+   "core": 96,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "291",
+   "koordinat": [
+    [
+     -6.2457558,
+     106.8000035
+    ],
+    [
+     -6.2465153,
+     106.7999306
+    ]
+   ]
+  },
+  {
+   "id": "J38",
+   "nama": "96",
+   "core": 96,
+   "folder": "RK MELAWAI > KABEL 2 > KABEL",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2457685,
+     106.8013404
+    ],
+    [
+     -6.2462527,
+     106.8013419
+    ],
+    [
+     -6.2472887,
+     106.8020651
+    ]
+   ]
+  },
+  {
+   "id": "J39",
+   "nama": "12",
+   "core": 12,
+   "folder": "RK MELAWAI > ROI MBLOCK SPACE",
+   "keterangan": "",
+   "koordinat": [
+    [
+     -6.2420509,
+     106.7986474
+    ],
+    [
+     -6.2421689,
+     106.7988165
+    ],
+    [
+     -6.2421649,
+     106.7990482
+    ],
+    [
+     -6.242168,
+     106.800749
+    ],
+    [
+     -6.2421691,
+     106.8009499
+    ],
+    [
+     -6.2415556,
+     106.8009293
+    ]
+   ]
+  }
+ ],
+ "ont": [
+  {
+   "kode": "ONT-MLW010601-01",
+   "titik_kode": "T005",
+   "dp_nama": "MLW 010601",
+   "rx": -15.3,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 6.1,
+   "ul": 4.2
+  },
+  {
+   "kode": "ONT-MLW010601-02",
+   "titik_kode": "T005",
+   "dp_nama": "MLW 010601",
+   "rx": -15.6,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 4.2,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW030101-01",
+   "titik_kode": "T006",
+   "dp_nama": "MLW 030101",
+   "rx": -18.2,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 5.2,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW030101-02",
+   "titik_kode": "T006",
+   "dp_nama": "MLW 030101",
+   "rx": -27.8,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 0.9,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW030101-03",
+   "titik_kode": "T006",
+   "dp_nama": "MLW 030101",
+   "rx": -22.9,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 7.8,
+   "ul": 3.7
+  },
+  {
+   "kode": "ONT-MLW030102-01",
+   "titik_kode": "T007",
+   "dp_nama": "MLW 030102",
+   "rx": -28.4,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 7,
+   "ul": 2.6
+  },
+  {
+   "kode": "ONT-MLW030102-02",
+   "titik_kode": "T007",
+   "dp_nama": "MLW 030102",
+   "rx": -25.6,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 3.4
+  },
+  {
+   "kode": "ONT-MLW030102-03",
+   "titik_kode": "T007",
+   "dp_nama": "MLW 030102",
+   "rx": -23.3,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 3.6,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW030103-01",
+   "titik_kode": "T008",
+   "dp_nama": "MLW 030103",
+   "rx": -24.4,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 2.1
+  },
+  {
+   "kode": "ONT-MLW030103-02",
+   "titik_kode": "T008",
+   "dp_nama": "MLW 030103",
+   "rx": -23.3,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 6.6,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW030103-03",
+   "titik_kode": "T008",
+   "dp_nama": "MLW 030103",
+   "rx": -17.3,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW030103-04",
+   "titik_kode": "T008",
+   "dp_nama": "MLW 030103",
+   "rx": -26.6,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 2,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW030104-01",
+   "titik_kode": "T009",
+   "dp_nama": "MLW 030104",
+   "rx": -18.3,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 2,
+   "ul": 1
+  },
+  {
+   "kode": "ONT-MLW030104-02",
+   "titik_kode": "T009",
+   "dp_nama": "MLW 030104",
+   "rx": -18.5,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 7,
+   "ul": 4.2
+  },
+  {
+   "kode": "ONT-MLW030104-03",
+   "titik_kode": "T009",
+   "dp_nama": "MLW 030104",
+   "rx": -21.9,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 3.1,
+   "ul": 1
+  },
+  {
+   "kode": "ONT-MLW030202-01",
+   "titik_kode": "T010",
+   "dp_nama": "MLW 030202",
+   "rx": -25.7,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW030202-02",
+   "titik_kode": "T010",
+   "dp_nama": "MLW 030202",
+   "rx": -22.2,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 3.4,
+   "ul": 4.2
+  },
+  {
+   "kode": "ONT-MLW030202-03",
+   "titik_kode": "T010",
+   "dp_nama": "MLW 030202",
+   "rx": -25.3,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 7.3,
+   "ul": 1.1
+  },
+  {
+   "kode": "ONT-MLW030203-01",
+   "titik_kode": "T011",
+   "dp_nama": "MLW 030203",
+   "rx": -24.4,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 5.2,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW030203-02",
+   "titik_kode": "T011",
+   "dp_nama": "MLW 030203",
+   "rx": -20.2,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW030203-03",
+   "titik_kode": "T011",
+   "dp_nama": "MLW 030203",
+   "rx": -22.1,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 5.4,
+   "ul": 1.7
+  },
+  {
+   "kode": "ONT-MLW030204-01",
+   "titik_kode": "T012",
+   "dp_nama": "MLW 030204",
+   "rx": -18.6,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 6.5,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW030204-02",
+   "titik_kode": "T012",
+   "dp_nama": "MLW 030204",
+   "rx": -26.7,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 7.8,
+   "ul": 1.8
+  },
+  {
+   "kode": "ONT-MLW030304-01",
+   "titik_kode": "T013",
+   "dp_nama": "MLW 030304",
+   "rx": -15.6,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 1.3,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW030304-02",
+   "titik_kode": "T013",
+   "dp_nama": "MLW 030304",
+   "rx": -19.3,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW030304-01",
+   "titik_kode": "T014",
+   "dp_nama": "MLW 030304",
+   "rx": -25.5,
+   "tx": 1.5,
+   "status_khusus": null,
+   "dl": 8,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW030304-02",
+   "titik_kode": "T014",
+   "dp_nama": "MLW 030304",
+   "rx": -24.6,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 0.4,
+   "ul": 1.3
+  },
+  {
+   "kode": "ONT-MLW030401-01",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "rx": -19.4,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 5.6,
+   "ul": 3.7
+  },
+  {
+   "kode": "ONT-MLW030401-02",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "rx": -20.3,
+   "tx": 2.9,
+   "status_khusus": null,
+   "dl": 7.2,
+   "ul": 1.2
+  },
+  {
+   "kode": "ONT-MLW030401-03",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "rx": -21.6,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 7.2,
+   "ul": 3.3
+  },
+  {
+   "kode": "ONT-MLW030401-04",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "rx": -20.4,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 4.9,
+   "ul": 1.1
+  },
+  {
+   "kode": "ONT-MLW030402-01",
+   "titik_kode": "T016",
+   "dp_nama": "MLW 030402",
+   "rx": -16.2,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 1,
+   "ul": 3.8
+  },
+  {
+   "kode": "ONT-MLW030402-02",
+   "titik_kode": "T016",
+   "dp_nama": "MLW 030402",
+   "rx": -16.4,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 5.2,
+   "ul": 2.5
+  },
+  {
+   "kode": "ONT-MLW030402-03",
+   "titik_kode": "T016",
+   "dp_nama": "MLW 030402",
+   "rx": -27,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 7.8,
+   "ul": 4.3
+  },
+  {
+   "kode": "ONT-MLW030402-04",
+   "titik_kode": "T016",
+   "dp_nama": "MLW 030402",
+   "rx": -18.7,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 4.1,
+   "ul": 2.4
+  },
+  {
+   "kode": "ONT-MLW030404-01",
+   "titik_kode": "T017",
+   "dp_nama": "MLW 030404",
+   "rx": -16.6,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 7,
+   "ul": 0.8
+  },
+  {
+   "kode": "ONT-MLW030404-02",
+   "titik_kode": "T017",
+   "dp_nama": "MLW 030404",
+   "rx": -16.4,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 5.8,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW030404-03",
+   "titik_kode": "T017",
+   "dp_nama": "MLW 030404",
+   "rx": -19.5,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 3.7,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW030404&030706-01",
+   "titik_kode": "T018",
+   "dp_nama": "MLW 030404 & 030706",
+   "rx": -23.3,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 3.5,
+   "ul": 2.1
+  },
+  {
+   "kode": "ONT-MLW030404&030706-02",
+   "titik_kode": "T018",
+   "dp_nama": "MLW 030404 & 030706",
+   "rx": -25.9,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 4.8,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW030404&030706-03",
+   "titik_kode": "T018",
+   "dp_nama": "MLW 030404 & 030706",
+   "rx": -26.1,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 5.4,
+   "ul": 3.3
+  },
+  {
+   "kode": "ONT-MLW030501-01",
+   "titik_kode": "T019",
+   "dp_nama": "MLW 030501",
+   "rx": -18.8,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 5.6,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW030501-02",
+   "titik_kode": "T019",
+   "dp_nama": "MLW 030501",
+   "rx": -22.6,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 4.3,
+   "ul": 2.7
+  },
+  {
+   "kode": "ONT-MLW030501-03",
+   "titik_kode": "T019",
+   "dp_nama": "MLW 030501",
+   "rx": -18,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 8.2,
+   "ul": 2.7
+  },
+  {
+   "kode": "ONT-MLW030501-04",
+   "titik_kode": "T019",
+   "dp_nama": "MLW 030501",
+   "rx": -20,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 6.2,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW030502-01",
+   "titik_kode": "T020",
+   "dp_nama": "MLW 030502",
+   "rx": -22.1,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 0.5,
+   "ul": 0.5
+  },
+  {
+   "kode": "ONT-MLW030502-02",
+   "titik_kode": "T020",
+   "dp_nama": "MLW 030502",
+   "rx": -24.5,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 2.8,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW030502-03",
+   "titik_kode": "T020",
+   "dp_nama": "MLW 030502",
+   "rx": -16.3,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 3.1,
+   "ul": 2.5
+  },
+  {
+   "kode": "ONT-MLW030503-01",
+   "titik_kode": "T021",
+   "dp_nama": "MLW 030503",
+   "rx": -24.2,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 1.6,
+   "ul": 1.2
+  },
+  {
+   "kode": "ONT-MLW030503-02",
+   "titik_kode": "T021",
+   "dp_nama": "MLW 030503",
+   "rx": -25.8,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 4.6,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW030503-03",
+   "titik_kode": "T021",
+   "dp_nama": "MLW 030503",
+   "rx": -19,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 0.6,
+   "ul": 4.2
+  },
+  {
+   "kode": "ONT-MLW030503-04",
+   "titik_kode": "T021",
+   "dp_nama": "MLW 030503",
+   "rx": -21.3,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 8,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW030504-01",
+   "titik_kode": "T022",
+   "dp_nama": "MLW 030504",
+   "rx": -21.8,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 4.2,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW030504-02",
+   "titik_kode": "T022",
+   "dp_nama": "MLW 030504",
+   "rx": -20.7,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 6.6,
+   "ul": 3.1
+  },
+  {
+   "kode": "ONT-MLW030504-03",
+   "titik_kode": "T022",
+   "dp_nama": "MLW 030504",
+   "rx": -24.4,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 4.4,
+   "ul": 0.3
+  },
+  {
+   "kode": "ONT-MLW030504-04",
+   "titik_kode": "T022",
+   "dp_nama": "MLW 030504",
+   "rx": -25.6,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 4.6,
+   "ul": 2.2
+  },
+  {
+   "kode": "ONT-MLW030602-01",
+   "titik_kode": "T023",
+   "dp_nama": "MLW 030602",
+   "rx": -26.1,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW030602-02",
+   "titik_kode": "T023",
+   "dp_nama": "MLW 030602",
+   "rx": -28.4,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW030602-03",
+   "titik_kode": "T023",
+   "dp_nama": "MLW 030602",
+   "rx": -24.1,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW030603-01",
+   "titik_kode": "T024",
+   "dp_nama": "MLW 030603",
+   "rx": -28.6,
+   "tx": 3.5,
+   "status_khusus": null,
+   "dl": 6.7,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW030603-02",
+   "titik_kode": "T024",
+   "dp_nama": "MLW 030603",
+   "rx": -21.4,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 0.7,
+   "ul": 2.7
+  },
+  {
+   "kode": "ONT-MLW030701-01",
+   "titik_kode": "T025",
+   "dp_nama": "MLW 030701",
+   "rx": -17.2,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW030701-02",
+   "titik_kode": "T025",
+   "dp_nama": "MLW 030701",
+   "rx": -25.9,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 2.5,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW030703-01",
+   "titik_kode": "T026",
+   "dp_nama": "MLW 030703",
+   "rx": -17.5,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 1.1,
+   "ul": 3.1
+  },
+  {
+   "kode": "ONT-MLW030703-02",
+   "titik_kode": "T026",
+   "dp_nama": "MLW 030703",
+   "rx": -27.2,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 7.7,
+   "ul": 0.3
+  },
+  {
+   "kode": "ONT-MLW030703-03",
+   "titik_kode": "T026",
+   "dp_nama": "MLW 030703",
+   "rx": -22.2,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 5.4,
+   "ul": 3.8
+  },
+  {
+   "kode": "ONT-MLW030703-04",
+   "titik_kode": "T026",
+   "dp_nama": "MLW 030703",
+   "rx": -22.8,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 4.8,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW030704-01",
+   "titik_kode": "T027",
+   "dp_nama": "MLW 030704",
+   "rx": -16.1,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 3.7,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW030704-02",
+   "titik_kode": "T027",
+   "dp_nama": "MLW 030704",
+   "rx": -15.5,
+   "tx": 2.9,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW030704-03",
+   "titik_kode": "T027",
+   "dp_nama": "MLW 030704",
+   "rx": null,
+   "tx": null,
+   "status_khusus": "los",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW030504(A)-01",
+   "titik_kode": "T028",
+   "dp_nama": "MLW 030504 (A)",
+   "rx": -20.4,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 2.5,
+   "ul": 1.8
+  },
+  {
+   "kode": "ONT-MLW030504(A)-02",
+   "titik_kode": "T028",
+   "dp_nama": "MLW 030504 (A)",
+   "rx": -20.6,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 2.1,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW030504(A)-03",
+   "titik_kode": "T028",
+   "dp_nama": "MLW 030504 (A)",
+   "rx": -15.7,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 0.6,
+   "ul": 0.2
+  },
+  {
+   "kode": "ONT-MLW030709-01",
+   "titik_kode": "T029",
+   "dp_nama": "MLW 030709",
+   "rx": -17.8,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 4.1,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW030709-02",
+   "titik_kode": "T029",
+   "dp_nama": "MLW 030709",
+   "rx": -22.2,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 1.4,
+   "ul": 0.8
+  },
+  {
+   "kode": "ONT-MLW030710-01",
+   "titik_kode": "T030",
+   "dp_nama": "MLW 030710",
+   "rx": -17,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW030710-02",
+   "titik_kode": "T030",
+   "dp_nama": "MLW 030710",
+   "rx": -27.4,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 1.5,
+   "ul": 1.9
+  },
+  {
+   "kode": "ONT-MLW030710-03",
+   "titik_kode": "T030",
+   "dp_nama": "MLW 030710",
+   "rx": -26.3,
+   "tx": 3.5,
+   "status_khusus": null,
+   "dl": 5.2,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW030711-01",
+   "titik_kode": "T031",
+   "dp_nama": "MLW 030711",
+   "rx": -29.2,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 6.6,
+   "ul": 2.7
+  },
+  {
+   "kode": "ONT-MLW030711-02",
+   "titik_kode": "T031",
+   "dp_nama": "MLW 030711",
+   "rx": -22.2,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 8,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW030712-01",
+   "titik_kode": "T032",
+   "dp_nama": "MLW 030712",
+   "rx": -28.4,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 0.9,
+   "ul": 0.4
+  },
+  {
+   "kode": "ONT-MLW030712-02",
+   "titik_kode": "T032",
+   "dp_nama": "MLW 030712",
+   "rx": -22.5,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 0.4,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW030712-03",
+   "titik_kode": "T032",
+   "dp_nama": "MLW 030712",
+   "rx": -22.5,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 7.7,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW020101-01",
+   "titik_kode": "T040",
+   "dp_nama": "MLW 020101",
+   "rx": -16,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 1.1,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW020101-02",
+   "titik_kode": "T040",
+   "dp_nama": "MLW 020101",
+   "rx": -26.1,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 1.4,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW020103-01",
+   "titik_kode": "T041",
+   "dp_nama": "MLW 020103",
+   "rx": -23.4,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 0.3,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW020103-02",
+   "titik_kode": "T041",
+   "dp_nama": "MLW 020103",
+   "rx": -16.5,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 3.2,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW020104-01",
+   "titik_kode": "T042",
+   "dp_nama": "MLW 020104",
+   "rx": -17.7,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 6.7,
+   "ul": 3.3
+  },
+  {
+   "kode": "ONT-MLW020104-02",
+   "titik_kode": "T042",
+   "dp_nama": "MLW 020104",
+   "rx": -20.7,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 6.5,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW020104-03",
+   "titik_kode": "T042",
+   "dp_nama": "MLW 020104",
+   "rx": -21,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 2.1,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW020201-01",
+   "titik_kode": "T043",
+   "dp_nama": "MLW 020201",
+   "rx": -18.9,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020201-02",
+   "titik_kode": "T043",
+   "dp_nama": "MLW 020201",
+   "rx": -18.7,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 2.4,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW020201-03",
+   "titik_kode": "T043",
+   "dp_nama": "MLW 020201",
+   "rx": -16.4,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 7.5,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW020202-01",
+   "titik_kode": "T044",
+   "dp_nama": "MLW 020202",
+   "rx": -20.2,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 6.8,
+   "ul": 2.1
+  },
+  {
+   "kode": "ONT-MLW020202-02",
+   "titik_kode": "T044",
+   "dp_nama": "MLW 020202",
+   "rx": -21.7,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 0.1
+  },
+  {
+   "kode": "ONT-MLW020203-01",
+   "titik_kode": "T045",
+   "dp_nama": "MLW 020203",
+   "rx": -19.7,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 1.8,
+   "ul": 2.6
+  },
+  {
+   "kode": "ONT-MLW020203-02",
+   "titik_kode": "T045",
+   "dp_nama": "MLW 020203",
+   "rx": -23.9,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 7.9,
+   "ul": 1.3
+  },
+  {
+   "kode": "ONT-MLW020204-01",
+   "titik_kode": "T046",
+   "dp_nama": "MLW 020204",
+   "rx": -26.5,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 2.9,
+   "ul": 4.3
+  },
+  {
+   "kode": "ONT-MLW020204-02",
+   "titik_kode": "T046",
+   "dp_nama": "MLW 020204",
+   "rx": -16.3,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW020204-03",
+   "titik_kode": "T046",
+   "dp_nama": "MLW 020204",
+   "rx": -22.2,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 3.4,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW020204-04",
+   "titik_kode": "T046",
+   "dp_nama": "MLW 020204",
+   "rx": -22,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 1.1,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW020301-01",
+   "titik_kode": "T047",
+   "dp_nama": "MLW 020301",
+   "rx": -20.9,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 4.8,
+   "ul": 2.1
+  },
+  {
+   "kode": "ONT-MLW020301-02",
+   "titik_kode": "T047",
+   "dp_nama": "MLW 020301",
+   "rx": -25.4,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 3.2,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW020301-03",
+   "titik_kode": "T047",
+   "dp_nama": "MLW 020301",
+   "rx": -21.4,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 3.1
+  },
+  {
+   "kode": "ONT-MLW020301-04",
+   "titik_kode": "T047",
+   "dp_nama": "MLW 020301",
+   "rx": -28.5,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 5.1,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW020302-01",
+   "titik_kode": "T048",
+   "dp_nama": "MLW 020302",
+   "rx": -19.2,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 6,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW020302-02",
+   "titik_kode": "T048",
+   "dp_nama": "MLW 020302",
+   "rx": -22.5,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 5.9,
+   "ul": 0.3
+  },
+  {
+   "kode": "ONT-MLW020303-01",
+   "titik_kode": "T049",
+   "dp_nama": "MLW 020303",
+   "rx": -19.2,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 3.8,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW020303-02",
+   "titik_kode": "T049",
+   "dp_nama": "MLW 020303",
+   "rx": -15.5,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 2.4,
+   "ul": 3.9
+  },
+  {
+   "kode": "ONT-MLW020401-01",
+   "titik_kode": "T050",
+   "dp_nama": "MLW 020401",
+   "rx": -19.6,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW020401-02",
+   "titik_kode": "T050",
+   "dp_nama": "MLW 020401",
+   "rx": -23.2,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 2.4,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW020401-03",
+   "titik_kode": "T050",
+   "dp_nama": "MLW 020401",
+   "rx": -25.7,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 0.4,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW020401-04",
+   "titik_kode": "T050",
+   "dp_nama": "MLW 020401",
+   "rx": -27.8,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 3.6,
+   "ul": 4.3
+  },
+  {
+   "kode": "ONT-MLW020402-01",
+   "titik_kode": "T051",
+   "dp_nama": "MLW 020402",
+   "rx": -17.2,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 2.9,
+   "ul": 0.2
+  },
+  {
+   "kode": "ONT-MLW020402-02",
+   "titik_kode": "T051",
+   "dp_nama": "MLW 020402",
+   "rx": -19.8,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 1.3,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW020403-01",
+   "titik_kode": "T052",
+   "dp_nama": "MLW 020403",
+   "rx": -20.3,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 7.8,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW020403-02",
+   "titik_kode": "T052",
+   "dp_nama": "MLW 020403",
+   "rx": -20.3,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 7.7,
+   "ul": 2.7
+  },
+  {
+   "kode": "ONT-MLW020403-03",
+   "titik_kode": "T052",
+   "dp_nama": "MLW 020403",
+   "rx": null,
+   "tx": null,
+   "status_khusus": "los",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020403-04",
+   "titik_kode": "T052",
+   "dp_nama": "MLW 020403",
+   "rx": -25,
+   "tx": 2.9,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW020404-01",
+   "titik_kode": "T053",
+   "dp_nama": "MLW 020404",
+   "rx": -16.8,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 7.1,
+   "ul": 0.3
+  },
+  {
+   "kode": "ONT-MLW020404-02",
+   "titik_kode": "T053",
+   "dp_nama": "MLW 020404",
+   "rx": -21.1,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 2.7,
+   "ul": 3.8
+  },
+  {
+   "kode": "ONT-MLW020404-03",
+   "titik_kode": "T053",
+   "dp_nama": "MLW 020404",
+   "rx": -19.1,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 6.8,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW020404-04",
+   "titik_kode": "T053",
+   "dp_nama": "MLW 020404",
+   "rx": -16,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 6.1,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW020501-01",
+   "titik_kode": "T054",
+   "dp_nama": "MLW 020501",
+   "rx": -16.8,
+   "tx": 1.5,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 1.1
+  },
+  {
+   "kode": "ONT-MLW020501-02",
+   "titik_kode": "T054",
+   "dp_nama": "MLW 020501",
+   "rx": -24.2,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 7.8,
+   "ul": 3.2
+  },
+  {
+   "kode": "ONT-MLW020502-01",
+   "titik_kode": "T055",
+   "dp_nama": "MLW 020502",
+   "rx": -18.2,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020502-02",
+   "titik_kode": "T055",
+   "dp_nama": "MLW 020502",
+   "rx": -20.8,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 5.7,
+   "ul": 1.1
+  },
+  {
+   "kode": "ONT-MLW020502-03",
+   "titik_kode": "T055",
+   "dp_nama": "MLW 020502",
+   "rx": -26.3,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 0.5,
+   "ul": 3.5
+  },
+  {
+   "kode": "ONT-MLW020502-04",
+   "titik_kode": "T055",
+   "dp_nama": "MLW 020502",
+   "rx": -20.1,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 0.7,
+   "ul": 0.3
+  },
+  {
+   "kode": "ONT-MLW020503-01",
+   "titik_kode": "T056",
+   "dp_nama": "MLW 020503",
+   "rx": -16.8,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 2,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW020503-02",
+   "titik_kode": "T056",
+   "dp_nama": "MLW 020503",
+   "rx": -29.7,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 2.9,
+   "ul": 3.9
+  },
+  {
+   "kode": "ONT-MLW020504-01",
+   "titik_kode": "T057",
+   "dp_nama": "MLW 020504",
+   "rx": -20.7,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 7.2,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW020504-02",
+   "titik_kode": "T057",
+   "dp_nama": "MLW 020504",
+   "rx": null,
+   "tx": null,
+   "status_khusus": "los",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020601-01",
+   "titik_kode": "T058",
+   "dp_nama": "MLW 020601",
+   "rx": -18.9,
+   "tx": 3.5,
+   "status_khusus": null,
+   "dl": 2.6,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW020601-02",
+   "titik_kode": "T058",
+   "dp_nama": "MLW 020601",
+   "rx": -19.1,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 6.7,
+   "ul": 3.5
+  },
+  {
+   "kode": "ONT-MLW020602-01",
+   "titik_kode": "T059",
+   "dp_nama": "MLW 020602",
+   "rx": -19.6,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 2.8,
+   "ul": 2.4
+  },
+  {
+   "kode": "ONT-MLW020602-02",
+   "titik_kode": "T059",
+   "dp_nama": "MLW 020602",
+   "rx": -20.6,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW020603-01",
+   "titik_kode": "T060",
+   "dp_nama": "MLW 020603",
+   "rx": -24.4,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 3.8,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW020603-02",
+   "titik_kode": "T060",
+   "dp_nama": "MLW 020603",
+   "rx": -28.7,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 1.8
+  },
+  {
+   "kode": "ONT-MLW020603-03",
+   "titik_kode": "T060",
+   "dp_nama": "MLW 020603",
+   "rx": -27.6,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 6.5,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW020604-01",
+   "titik_kode": "T061",
+   "dp_nama": "MLW 020604",
+   "rx": -24.1,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 4.3,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW020604-02",
+   "titik_kode": "T061",
+   "dp_nama": "MLW 020604",
+   "rx": -26.1,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 8.5,
+   "ul": 0.1
+  },
+  {
+   "kode": "ONT-MLW020604-03",
+   "titik_kode": "T061",
+   "dp_nama": "MLW 020604",
+   "rx": -19.4,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 8,
+   "ul": 3.8
+  },
+  {
+   "kode": "ONT-MLW020701-01",
+   "titik_kode": "T062",
+   "dp_nama": "MLW 020701",
+   "rx": -24.7,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 2,
+   "ul": 1.7
+  },
+  {
+   "kode": "ONT-MLW020701-02",
+   "titik_kode": "T062",
+   "dp_nama": "MLW 020701",
+   "rx": -15.4,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 6.7,
+   "ul": 1.9
+  },
+  {
+   "kode": "ONT-MLW020701-03",
+   "titik_kode": "T062",
+   "dp_nama": "MLW 020701",
+   "rx": -16.1,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 8,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW020701-04",
+   "titik_kode": "T062",
+   "dp_nama": "MLW 020701",
+   "rx": -22.5,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 7.5,
+   "ul": 2.6
+  },
+  {
+   "kode": "ONT-MLW020702-01",
+   "titik_kode": "T063",
+   "dp_nama": "MLW 020702",
+   "rx": -25.6,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 4.7,
+   "ul": 3.7
+  },
+  {
+   "kode": "ONT-MLW020702-02",
+   "titik_kode": "T063",
+   "dp_nama": "MLW 020702",
+   "rx": -21.5,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 6.3,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW020702-03",
+   "titik_kode": "T063",
+   "dp_nama": "MLW 020702",
+   "rx": -28.1,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 1.6,
+   "ul": 0.1
+  },
+  {
+   "kode": "ONT-MLW020703-01",
+   "titik_kode": "T064",
+   "dp_nama": "MLW 020703",
+   "rx": -25.3,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 3.3,
+   "ul": 1.2
+  },
+  {
+   "kode": "ONT-MLW020703-02",
+   "titik_kode": "T064",
+   "dp_nama": "MLW 020703",
+   "rx": -19.6,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 3.3,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW020703-03",
+   "titik_kode": "T064",
+   "dp_nama": "MLW 020703",
+   "rx": -26.5,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 6.1,
+   "ul": 3.4
+  },
+  {
+   "kode": "ONT-MLW020703-04",
+   "titik_kode": "T064",
+   "dp_nama": "MLW 020703",
+   "rx": -21.1,
+   "tx": 2.9,
+   "status_khusus": null,
+   "dl": 1.8,
+   "ul": 2.2
+  },
+  {
+   "kode": "ONT-MLW020704-01",
+   "titik_kode": "T065",
+   "dp_nama": "MLW 020704",
+   "rx": -17.7,
+   "tx": 1.5,
+   "status_khusus": null,
+   "dl": 4.1,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW020704-02",
+   "titik_kode": "T065",
+   "dp_nama": "MLW 020704",
+   "rx": -24.7,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 3,
+   "ul": 0.8
+  },
+  {
+   "kode": "ONT-MLW020801-01",
+   "titik_kode": "T066",
+   "dp_nama": "MLW 020801",
+   "rx": -15.1,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 7.5,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW020801-02",
+   "titik_kode": "T066",
+   "dp_nama": "MLW 020801",
+   "rx": -19.7,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020802-01",
+   "titik_kode": "T067",
+   "dp_nama": "MLW 020802",
+   "rx": -16.6,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 8.4,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW020802-02",
+   "titik_kode": "T067",
+   "dp_nama": "MLW 020802",
+   "rx": -16.2,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 2.7,
+   "ul": 4.3
+  },
+  {
+   "kode": "ONT-MLW020802-03",
+   "titik_kode": "T067",
+   "dp_nama": "MLW 020802",
+   "rx": -20.5,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW020803-01",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "rx": -20.6,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW020803-02",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "rx": -26.5,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 4.7,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW020803-03",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "rx": -22.7,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 2.5,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW020803-04",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "rx": -17.3,
+   "tx": 1.6,
+   "status_khusus": null,
+   "dl": 0.8,
+   "ul": 0.5
+  },
+  {
+   "kode": "ONT-MLW020804-01",
+   "titik_kode": "T069",
+   "dp_nama": "MLW 020804",
+   "rx": -19.9,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 1,
+   "ul": 2.9
+  },
+  {
+   "kode": "ONT-MLW020804-02",
+   "titik_kode": "T069",
+   "dp_nama": "MLW 020804",
+   "rx": -25.4,
+   "tx": 3,
+   "status_khusus": null,
+   "dl": 5.7,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW020804-03",
+   "titik_kode": "T069",
+   "dp_nama": "MLW 020804",
+   "rx": -24.3,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 2.4,
+   "ul": 4
+  },
+  {
+   "kode": "ONT-MLW020804-04",
+   "titik_kode": "T069",
+   "dp_nama": "MLW 020804",
+   "rx": -15.9,
+   "tx": 3.5,
+   "status_khusus": null,
+   "dl": 5.1,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW020902-01",
+   "titik_kode": "T070",
+   "dp_nama": "MLW 020902",
+   "rx": -23,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 2.8,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW020902-02",
+   "titik_kode": "T070",
+   "dp_nama": "MLW 020902",
+   "rx": -20.3,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 6.6,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW020902-03",
+   "titik_kode": "T070",
+   "dp_nama": "MLW 020902",
+   "rx": -17.4,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 1.5,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW020902-04",
+   "titik_kode": "T070",
+   "dp_nama": "MLW 020902",
+   "rx": -28.2,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 7.2,
+   "ul": 2.3
+  },
+  {
+   "kode": "ONT-MLW020904-01",
+   "titik_kode": "T071",
+   "dp_nama": "MLW 020904",
+   "rx": -25.1,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 0.6,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW020904-02",
+   "titik_kode": "T071",
+   "dp_nama": "MLW 020904",
+   "rx": -19.9,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 3.1,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW020904-03",
+   "titik_kode": "T071",
+   "dp_nama": "MLW 020904",
+   "rx": -26.8,
+   "tx": 2.7,
+   "status_khusus": null,
+   "dl": 5.9,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW021002-01",
+   "titik_kode": "T072",
+   "dp_nama": "MLW 021002",
+   "rx": -24.1,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 1,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW021002-02",
+   "titik_kode": "T072",
+   "dp_nama": "MLW 021002",
+   "rx": -26.6,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 4.2,
+   "ul": 1
+  },
+  {
+   "kode": "ONT-MLW021002-03",
+   "titik_kode": "T072",
+   "dp_nama": "MLW 021002",
+   "rx": -18.1,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 7.5,
+   "ul": 0.4
+  },
+  {
+   "kode": "ONT-MLW021003-01",
+   "titik_kode": "T073",
+   "dp_nama": "MLW 021003",
+   "rx": -22.8,
+   "tx": 2.5,
+   "status_khusus": null,
+   "dl": 4.9,
+   "ul": 3.4
+  },
+  {
+   "kode": "ONT-MLW021003-02",
+   "titik_kode": "T073",
+   "dp_nama": "MLW 021003",
+   "rx": -20.9,
+   "tx": null,
+   "status_khusus": "offline",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW021101-01",
+   "titik_kode": "T074",
+   "dp_nama": "MLW 021101",
+   "rx": -18.8,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 8.1,
+   "ul": 3.3
+  },
+  {
+   "kode": "ONT-MLW021101-02",
+   "titik_kode": "T074",
+   "dp_nama": "MLW 021101",
+   "rx": -20.4,
+   "tx": 2.1,
+   "status_khusus": null,
+   "dl": 5.5,
+   "ul": 0.7
+  },
+  {
+   "kode": "ONT-MLW021101-03",
+   "titik_kode": "T074",
+   "dp_nama": "MLW 021101",
+   "rx": -23.2,
+   "tx": 3.2,
+   "status_khusus": null,
+   "dl": 7.6,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW021103-01",
+   "titik_kode": "T075",
+   "dp_nama": "MLW 021103",
+   "rx": -28.5,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 3.3,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW021103-02",
+   "titik_kode": "T075",
+   "dp_nama": "MLW 021103",
+   "rx": -24.1,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 4.6,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW021104-01",
+   "titik_kode": "T076",
+   "dp_nama": "MLW 021104",
+   "rx": -16.4,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 0.9,
+   "ul": 0.9
+  },
+  {
+   "kode": "ONT-MLW021104-02",
+   "titik_kode": "T076",
+   "dp_nama": "MLW 021104",
+   "rx": -20.8,
+   "tx": 1.5,
+   "status_khusus": null,
+   "dl": 5.8,
+   "ul": 0.4
+  },
+  {
+   "kode": "ONT-MLW021104-03",
+   "titik_kode": "T076",
+   "dp_nama": "MLW 021104",
+   "rx": -22.8,
+   "tx": 2,
+   "status_khusus": null,
+   "dl": 6.5,
+   "ul": 2.8
+  },
+  {
+   "kode": "ONT-MLW021104-04",
+   "titik_kode": "T076",
+   "dp_nama": "MLW 021104",
+   "rx": -23.2,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 5.8,
+   "ul": 2.2
+  },
+  {
+   "kode": "ONT-MLW021201-01",
+   "titik_kode": "T077",
+   "dp_nama": "MLW 021201",
+   "rx": -20.9,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 5.8,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW021201-02",
+   "titik_kode": "T077",
+   "dp_nama": "MLW 021201",
+   "rx": -18,
+   "tx": 3.3,
+   "status_khusus": null,
+   "dl": 3.6,
+   "ul": 1.1
+  },
+  {
+   "kode": "ONT-MLW021201-03",
+   "titik_kode": "T077",
+   "dp_nama": "MLW 021201",
+   "rx": -26.2,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 1.6,
+   "ul": 1.2
+  },
+  {
+   "kode": "ONT-MLW021201-04",
+   "titik_kode": "T077",
+   "dp_nama": "MLW 021201",
+   "rx": -20.5,
+   "tx": 3.1,
+   "status_khusus": null,
+   "dl": 2.3,
+   "ul": 2.4
+  },
+  {
+   "kode": "ONT-MLW021204-01",
+   "titik_kode": "T078",
+   "dp_nama": "MLW 021204",
+   "rx": -22.1,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 3.4,
+   "ul": 1.5
+  },
+  {
+   "kode": "ONT-MLW021204-02",
+   "titik_kode": "T078",
+   "dp_nama": "MLW 021204",
+   "rx": -23,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 1.5,
+   "ul": 4.1
+  },
+  {
+   "kode": "ONT-MLW021205-01",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "rx": null,
+   "tx": null,
+   "status_khusus": "los",
+   "dl": 0,
+   "ul": 0
+  },
+  {
+   "kode": "ONT-MLW021205-02",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "rx": -16.7,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 0.3,
+   "ul": 3
+  },
+  {
+   "kode": "ONT-MLW021205-03",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "rx": -28.3,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 7.9,
+   "ul": 3.8
+  },
+  {
+   "kode": "ONT-MLW021205-04",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "rx": -16.4,
+   "tx": 1.9,
+   "status_khusus": null,
+   "dl": 4.9,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW021206-01",
+   "titik_kode": "T080",
+   "dp_nama": "MLW 021206",
+   "rx": -25,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 2.5,
+   "ul": 0.6
+  },
+  {
+   "kode": "ONT-MLW021206-02",
+   "titik_kode": "T080",
+   "dp_nama": "MLW 021206",
+   "rx": -27,
+   "tx": 2.4,
+   "status_khusus": null,
+   "dl": 4,
+   "ul": 1.6
+  },
+  {
+   "kode": "ONT-MLW021206-03",
+   "titik_kode": "T080",
+   "dp_nama": "MLW 021206",
+   "rx": -22.7,
+   "tx": 3.4,
+   "status_khusus": null,
+   "dl": 2.7,
+   "ul": 2.2
+  },
+  {
+   "kode": "ONT-MLW021206-04",
+   "titik_kode": "T080",
+   "dp_nama": "MLW 021206",
+   "rx": -19.1,
+   "tx": 1.5,
+   "status_khusus": null,
+   "dl": 2.8,
+   "ul": 2
+  },
+  {
+   "kode": "ONT-MLW021209-01",
+   "titik_kode": "T081",
+   "dp_nama": "MLW 021209",
+   "rx": -29.5,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 4.8,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW021209-02",
+   "titik_kode": "T081",
+   "dp_nama": "MLW 021209",
+   "rx": -19.3,
+   "tx": 2.2,
+   "status_khusus": null,
+   "dl": 2.1,
+   "ul": 3.3
+  },
+  {
+   "kode": "ONT-MLW021210-01",
+   "titik_kode": "T082",
+   "dp_nama": "MLW 021210",
+   "rx": -16.7,
+   "tx": 2.6,
+   "status_khusus": null,
+   "dl": 2.9,
+   "ul": 0.8
+  },
+  {
+   "kode": "ONT-MLW021210-02",
+   "titik_kode": "T082",
+   "dp_nama": "MLW 021210",
+   "rx": -21.9,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 1.5,
+   "ul": 1.9
+  },
+  {
+   "kode": "ONT-MLW021210-03",
+   "titik_kode": "T082",
+   "dp_nama": "MLW 021210",
+   "rx": -16.3,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 2.9,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW021211-01",
+   "titik_kode": "T083",
+   "dp_nama": "MLW 021211",
+   "rx": -21.2,
+   "tx": 1.8,
+   "status_khusus": null,
+   "dl": 2.5,
+   "ul": 3.6
+  },
+  {
+   "kode": "ONT-MLW021211-02",
+   "titik_kode": "T083",
+   "dp_nama": "MLW 021211",
+   "rx": -19.9,
+   "tx": 2.9,
+   "status_khusus": null,
+   "dl": 0.6,
+   "ul": 4.4
+  },
+  {
+   "kode": "ONT-MLW030708-01",
+   "titik_kode": "T093",
+   "dp_nama": "MLW 030708",
+   "rx": -23.1,
+   "tx": 2.8,
+   "status_khusus": null,
+   "dl": 3.4,
+   "ul": 1.4
+  },
+  {
+   "kode": "ONT-MLW030708-02",
+   "titik_kode": "T093",
+   "dp_nama": "MLW 030708",
+   "rx": -22.1,
+   "tx": 2.3,
+   "status_khusus": null,
+   "dl": 2.2,
+   "ul": 1.8
+  },
+  {
+   "kode": "ONT-MLW030708-03",
+   "titik_kode": "T093",
+   "dp_nama": "MLW 030708",
+   "rx": -23.1,
+   "tx": 1.7,
+   "status_khusus": null,
+   "dl": 6.6,
+   "ul": 4.2
+  }
+ ],
+ "gangguan": [
+  {
+   "tanggal": "2026-10-31",
+   "titik_kode": "T031",
+   "dp_nama": "MLW 030711",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-10-31",
+   "titik_kode": "T054",
+   "dp_nama": "MLW 020501",
+   "penyebab": "Kabel putus",
+   "durasi_jam": 0.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-10-31",
+   "titik_kode": "T056",
+   "dp_nama": "MLW 020503",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 7.9,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-01",
+   "titik_kode": "T057",
+   "dp_nama": "MLW 020504",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 7,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-01",
+   "titik_kode": "T077",
+   "dp_nama": "MLW 021201",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 6.1,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-02",
+   "titik_kode": "T066",
+   "dp_nama": "MLW 020801",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 4,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-03",
+   "titik_kode": "T027",
+   "dp_nama": "MLW 030704",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 6.9,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-04",
+   "titik_kode": "T065",
+   "dp_nama": "MLW 020704",
+   "penyebab": "ONT rusak",
+   "durasi_jam": 7.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-06",
+   "titik_kode": "T030",
+   "dp_nama": "MLW 030710",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 5.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-06",
+   "titik_kode": "T043",
+   "dp_nama": "MLW 020201",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 3,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-06",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 6.4,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-07",
+   "titik_kode": "T007",
+   "dp_nama": "MLW 030102",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 4.7,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-07",
+   "titik_kode": "T067",
+   "dp_nama": "MLW 020802",
+   "penyebab": "Konektor kotor/longgar",
+   "durasi_jam": 0.7,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-08",
+   "titik_kode": "T072",
+   "dp_nama": "MLW 021002",
+   "penyebab": "Konektor kotor/longgar",
+   "durasi_jam": 7.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-09",
+   "titik_kode": "T081",
+   "dp_nama": "MLW 021209",
+   "penyebab": "ONT rusak",
+   "durasi_jam": 7.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-09",
+   "titik_kode": "T005",
+   "dp_nama": "MLW 010601",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 5.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-09",
+   "titik_kode": "T049",
+   "dp_nama": "MLW 020303",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 6.4,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-10",
+   "titik_kode": "T067",
+   "dp_nama": "MLW 020802",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 5.4,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-10",
+   "titik_kode": "T006",
+   "dp_nama": "MLW 030101",
+   "penyebab": "Kabel putus",
+   "durasi_jam": 3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-11",
+   "titik_kode": "T054",
+   "dp_nama": "MLW 020501",
+   "penyebab": "Kabel putus",
+   "durasi_jam": 1.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-13",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 4.9,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-13",
+   "titik_kode": "T068",
+   "dp_nama": "MLW 020803",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 3.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-14",
+   "titik_kode": "T058",
+   "dp_nama": "MLW 020601",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 7.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-16",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 6.2,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-16",
+   "titik_kode": "T069",
+   "dp_nama": "MLW 020804",
+   "penyebab": "Kabel putus",
+   "durasi_jam": 1.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-19",
+   "titik_kode": "T075",
+   "dp_nama": "MLW 021103",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 1.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-23",
+   "titik_kode": "T016",
+   "dp_nama": "MLW 030402",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 3.8,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-25",
+   "titik_kode": "T074",
+   "dp_nama": "MLW 021101",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 2.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-25",
+   "titik_kode": "T053",
+   "dp_nama": "MLW 020404",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 7.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-27",
+   "titik_kode": "T079",
+   "dp_nama": "MLW 021205",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 4.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-27",
+   "titik_kode": "T011",
+   "dp_nama": "MLW 030203",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 6.5,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-29",
+   "titik_kode": "T063",
+   "dp_nama": "MLW 020702",
+   "penyebab": "Kabel putus",
+   "durasi_jam": 6.4,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-29",
+   "titik_kode": "T082",
+   "dp_nama": "MLW 021210",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 7.5,
+   "status": "Dalam penanganan"
+  },
+  {
+   "tanggal": "2026-11-29",
+   "titik_kode": "T043",
+   "dp_nama": "MLW 020201",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 5.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-30",
+   "titik_kode": "T070",
+   "dp_nama": "MLW 020902",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 2.2,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-11-30",
+   "titik_kode": "T024",
+   "dp_nama": "MLW 030603",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 1.2,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-02",
+   "titik_kode": "T040",
+   "dp_nama": "MLW 020101",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 5.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-02",
+   "titik_kode": "T042",
+   "dp_nama": "MLW 020104",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 5.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-02",
+   "titik_kode": "T032",
+   "dp_nama": "MLW 030712",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 6.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-02",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 2.3,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-03",
+   "titik_kode": "T025",
+   "dp_nama": "MLW 030701",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 0.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-03",
+   "titik_kode": "T031",
+   "dp_nama": "MLW 030711",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 5.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-06",
+   "titik_kode": "T019",
+   "dp_nama": "MLW 030501",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 5.4,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-07",
+   "titik_kode": "T028",
+   "dp_nama": "MLW 030504 (A)",
+   "penyebab": "Splitter bermasalah",
+   "durasi_jam": 5.7,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-07",
+   "titik_kode": "T015",
+   "dp_nama": "MLW 030401",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 3.6,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-07",
+   "titik_kode": "T066",
+   "dp_nama": "MLW 020801",
+   "penyebab": "ONT rusak",
+   "durasi_jam": 5.1,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-07",
+   "titik_kode": "T007",
+   "dp_nama": "MLW 030102",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 4.8,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-09",
+   "titik_kode": "T048",
+   "dp_nama": "MLW 020302",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 0.9,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-09",
+   "titik_kode": "T024",
+   "dp_nama": "MLW 030603",
+   "penyebab": "Gangguan daya",
+   "durasi_jam": 2.9,
+   "status": "Selesai"
+  },
+  {
+   "tanggal": "2026-12-11",
+   "titik_kode": "T014",
+   "dp_nama": "MLW 030304",
+   "penyebab": "Redaman tinggi",
+   "durasi_jam": 6.4,
+   "status": "Selesai"
+  }
+ ]
+}

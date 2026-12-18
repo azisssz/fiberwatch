@@ -1,0 +1,60 @@
+services:
+  php:
+    build:
+      context: ./php
+    image: fiberwatch-php:latest
+    container_name: fiberwatch_php
+    volumes:
+      - ./src:/var/www/html
+    ports:
+      - "5173:5173"
+    environment:
+      PROJECT_NAME: fiberwatch
+      APP_PORT: ${APP_PORT:-8080}
+      DB_PASSWORD: ${DB_PASSWORD}
+    depends_on:
+      - db
+    healthcheck:
+      test: ["CMD", "composer", "--version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  nginx:
+    build:
+      context: ./nginx
+    image: fiberwatch-nginx:latest
+    container_name: fiberwatch_nginx
+    ports:
+      - "${APP_PORT:-8080}:80"
+    volumes:
+      - ./src:/var/www/html
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - php
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "curl --silent --show-error --fail http://localhost/up || exit 1",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  db:
+    image: mariadb:10.11
+    container_name: fiberwatch_db
+    ports:
+      - "13306:3306"
+    environment:
+      MYSQL_DATABASE: fiberwatch
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - ./db/conf.d:/etc/mysql/conf.d
+      - ./db/data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
