@@ -3,10 +3,7 @@ FROM serversideup/php:8.4-fpm-nginx
 
 WORKDIR /var/www/html
 
-ENV APP_ENV=production
-ENV PORT=8080
-
-COPY . .
+COPY src/ .
 
 RUN composer install --no-dev --optimize-autoloader --no-interaction
 
