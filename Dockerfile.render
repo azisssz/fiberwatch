@@ -5,13 +5,13 @@ WORKDIR /var/www/html
 
 COPY src/ .
 
-RUN composer install --no-dev --optimize-autoloader --no-interaction -vvv
-
 RUN mkdir -p storage/framework/cache/data \
     storage/framework/sessions \
     storage/framework/views \
     storage/logs \
     bootstrap/cache \
-    && chmod -R 775 storage bootstrap/cache
+    && chmod -R 777 storage bootstrap/cache
+
+RUN composer install --no-dev --optimize-autoloader --no-interaction
 
 EXPOSE 8080
