@@ -20,6 +20,4 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction
 
 RUN chmod -R 777 storage bootstrap/cache
 
-RUN php artisan key:generate
-
 EXPOSE 8080
