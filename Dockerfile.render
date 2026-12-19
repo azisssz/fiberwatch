@@ -1,16 +1,16 @@
 
-FROM serversideup/php:8.4-fpm-nginx
-
 WORKDIR /var/www/html
 
-COPY src/ .
+COPY --chown=www-data:www-data src/ .
 
 RUN mkdir -p storage/framework/cache/data \
     storage/framework/sessions \
     storage/framework/views \
     storage/logs \
     bootstrap/cache \
-    && chmod -R 777 storage bootstrap/cache
+    && chown -R www-data:www-data storage bootstrap/cache
+
+USER www-data
 
 RUN composer install --no-dev --optimize-autoloader --no-interaction
 
