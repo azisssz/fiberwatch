@@ -1,4 +1,8 @@
 
+FROM serversideup/php:8.4-fpm-nginx
+
+USER root
+
 WORKDIR /var/www/html
 
 COPY --chown=www-data:www-data src/ .
