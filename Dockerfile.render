@@ -5,7 +5,7 @@ WORKDIR /var/www/html
 
 COPY src/ .
 
-RUN composer install --no-dev --optimize-autoloader --no-interaction
+RUN composer install --no-dev --optimize-autoloader --no-interaction -vvv
 
 RUN mkdir -p storage/framework/cache/data \
     storage/framework/sessions \
