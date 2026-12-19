@@ -1,0 +1,20 @@
+
+FROM serversideup/php:8.4-fpm-nginx
+
+WORKDIR /var/www/html
+
+ENV APP_ENV=production
+ENV PORT=8080
+
+COPY . .
+
+RUN composer install --no-dev --optimize-autoloader --no-interaction
+
+RUN mkdir -p storage/framework/cache/data \
+    storage/framework/sessions \
+    storage/framework/views \
+    storage/logs \
+    bootstrap/cache \
+    && chmod -R 775 storage bootstrap/cache
+
+EXPOSE 8080
